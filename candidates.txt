@@ -1,0 +1,50 @@
+# Best Excuse Wins — candidate pool + internal pairwise tournament
+# Gate: 1-140 chars, exactly 1 sentence (exactly 1 period, at the end),
+# 12-24 words target (hard window 11-26), zero stock tropes, zero wrapping
+# quotes, punchline on the last words. All counts verified by Python.
+# Judge criteria (kit, in order): 1. stays on subject; 2. sounds like a
+# real excuse said out loud, specific voice/detail; 3. surprise /
+# understatement / sharp turn, not stock or pun; 4. lands on first
+# reading; 5. tight, every word carrying weight.
+# PDF references were NEVER copied; no candidate is byte-identical to any.
+
+## DISQUALIFIED ON STRUCTURE (never entered the pool)
+- C1b "I sent it yesterday to myself from my work email and even replied 'thanks, great work.'" (16w, 87) — FAIL: ends with a quote, so the period is NOT the final character; the PDF's own filter rejects it. The quoted form is a trap; C1a (no quotes) is the clean version.
+- Coordinator V1 original "I sent it yesterday. To myself. From my work email. I even replied 'thanks, great work.'" (88) — FOUR sentences. Rewritten as C1a.
+- Coordinator V2 original "I finished it at 2 a.m., then my toddler renamed the file 'poop'..." — "2 a.m." is TWO periods mid-sentence. Rewritten as C2a/C2b/C2c.
+- Coordinator V3 original "I emailed it at 11:58 p.m. - from the draft folder..." — "11:58 p.m." is a mid-sentence period. Rewritten as C3a/C3b.
+
+## POOL (21 candidates, all hard-filter PASS)
+C1a (18w, 92)  I sent it yesterday to myself from my work email and even replied thanks for the great work.
+C2a (19w, 93)  I finished it at 2am, then my toddler renamed the file poop and I couldn't find it until now.
+C2b (19w, 95)  I finished it at 2am, then my toddler renamed the file 'poop' and I couldn't find it until now.
+C2c (22w, 110) I finished it at two in the morning, then my toddler renamed the file 'poop' and I couldn't find it until now.
+C3a (18w, 100) I emailed it two minutes before midnight from the draft folder where it has lived unread ever since.
+C3b (16w, 84)  I emailed it at midnight from the draft folder where it has lived unread ever since.
+A1  (20w, 116) I missed the deadline because I spent four hours teaching my smart speaker the correct pronunciation of my own name.
+A2  (22w, 109) The report is late because my autocorrect kept changing the client name to my ex and I refused to let it win.
+B1  (20w, 111) I missed the cutoff because I went to fix one crooked picture frame and ended up repainting the entire hallway.
+B2  (21w, 108) The deck is late because I opened the file to change one comma and woke up with a color-coded filing system.
+D1  (20w, 118) I couldn't submit on time because the building manager needed my signature on form 27B before the elevator would open.
+D2  (23w, 117) The files are late because I queued at the post office for a stamp that only exists on Tuesdays between nine and ten.
+E1  (20w, 102) I missed the deadline because my cat sat on the keyboard and I have learned not to negotiate with her.
+E2  (20w, 98)  I missed the handoff because my toddler hid my laptop in the laundry and then asked me to find it.
+F1  (18w, 98)  I didn't finish the slides because I built a spreadsheet to rank my excuses and the deadline lost.
+F2  (17w, 97)  The report is late because I spent the morning writing a five-step plan for starting it tomorrow.
+G1  (22w, 114) I missed the deadline because a tourist asked me for directions and I spent an hour pretending to be a tour guide.
+G2  (20w, 102) The build is late because security mistook me for the new intern and I was too polite to correct them.
+H1  (20w, 104) I missed the call because my phone kept autocorrecting yes to no and I believed it by the third message. [REVISED to H1f: "missed the call" is ambiguous vs the deadline subject; H1f uses "missed the deadline", 20w, ~108]
+H1f (20w, ~108) I missed the deadline because my phone kept autocorrecting yes to no and I believed it by the third message.
+H2  (21w, 119) The draft is late because I looked up one word in the dictionary and surfaced three hours later in medieval beekeeping.
+
+## TOURNAMENT (top-7 round-robin, kit criteria in order, margin 1 each)
+Champion C1a: 6-0. Beat C3a (C2 edge: more original voice; C3a's punchline lands mid-sentence), F1 (C2 edge: sounds more like a real confession than a constructed joke), F2 (C3 edge: 4-step self-praise escalation is a bigger laugh than the procrastination-plan irony), B2 (C2 edge: more like a real excuse; B2's filing-system jump is more surreal), H2 (C2 edge: rabbit-hole pattern matches a PDF reference), C2b (C2 edge: less trope-y than toddler+poop; C2b's 'poop' surprise is strong but the premise is a known trope).
+Runner-up C3a: 5-1 (lost only to C1a). Beat F1, F2, B2, H2, C2b.
+F1: 4-2 (lost to C1a, C3a). Beat F2, B2, H2, C2b.
+F2: 3-3. B2: 3-3. C2b: 1-5 (beat H2 only). H2: 0-6.
+Also spot-checked vs the rest of the pool: C1a beats A2, D2, G2, E2, C2a, C3b, H1f on C2/C3/C5.
+
+## CHAMPION
+I sent it yesterday to myself from my work email and even replied thanks for the great work.
+18 words, 92 chars / 92 bytes, exactly 1 sentence, exactly 1 period (at the end).
+Output sha256: 07dc8a21098147a2ecbe157595adba7ec8a89a31988fa90136f8c7300e9194ea
